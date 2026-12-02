@@ -1,0 +1,17 @@
+{
+ "corpus": "vn/national/acts",
+ "path": "vietnam/national/acts",
+ "acts": 162,
+ "future_branch": "tuong-lai",
+ "publisher": "Cơ sở dữ liệu quốc gia về pháp luật (vbpl.vn, Bộ Tư pháp)",
+ "name": "Vietnam",
+ "code": "VN",
+ "language": "vi",
+ "coverage": "162 acts, 369 dated versions from 2000-04-01 to 2026-10-01",
+ "history": "in-force",
+ "history_from": "2000-04-01",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: Cơ sở dữ liệu quốc gia về pháp luật (vbpl.vn, Bộ Tư pháp).",
+ "in_force_trailer": "In-force"
+}
