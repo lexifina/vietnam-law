@@ -83,7 +83,7 @@ Each act's first version is credited to the act itself, and each change to the a
 
 See [`LICENSE`](LICENSE). Legal normative documents are not protected by copyright in Vietnam (Luật Sở hữu trí tuệ 50/2005/QH11, Điều 15 khoản 2, quoted in `LICENSE`). Lexifina's arrangement of the history, its commit messages, tables and tools are dedicated to the public domain under CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
