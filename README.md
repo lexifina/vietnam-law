@@ -83,7 +83,7 @@ Phiên bản đầu tiên của mỗi văn bản được ghi công cho chính v
 
 Xem [`LICENSE`](LICENSE). Văn bản quy phạm pháp luật không thuộc đối tượng bảo hộ quyền tác giả tại Việt Nam (Luật Sở hữu trí tuệ 50/2005/QH11, Điều 15 khoản 2, được trích dẫn trong `LICENSE`). Cách Lexifina sắp xếp lịch sử, các thông điệp commit, bảng biểu và công cụ được dành cho phạm vi công cộng theo CC0 1.0.
 
-Không có mô hình AI nào viết, dịch hay sửa văn bản pháp luật, và không có mô hình nào chạy khi xây dựng; các tập lệnh do Claude Code viết (xem [`REPRODUCE.md`](REPRODUCE.md)).
+Không có mô hình AI nào viết, dịch hay sửa văn bản pháp luật, và không có mô hình nào chạy khi xây dựng; các tập lệnh do an AI model viết (xem [`REPRODUCE.md`](REPRODUCE.md)).
 
 Văn bản này là bản dịch của bản tiếng Anh ([README.en.md](README.en.md)); nếu có khác biệt, bản tiếng Anh được ưu tiên áp dụng.
 
