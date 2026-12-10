@@ -127,3 +127,5 @@ HP · 2 versions, from 2014-01-01 (latest in force: 2025-06-16) · <https://vbpl
 | Cấu trúc (phần, chương, mục) | [cau-truc.md](cau-truc.md) | 0 |  |
 | Kết thúc | [ket-thuc.md](ket-thuc.md) | 0 |  |
 | Lời mở đầu | [loi-mo-dau.md](loi-mo-dau.md) | 0 |  |
+
+- [notes.json](notes.json): the notes of the official consolidated text (VBHN 52/VBHN-VPQH, Công báo 2025), word for word; [nq-203-2025-dieu-2.md](nq-203-2025-dieu-2.md): Article 2 of Resolution 203/2025/QH15. Written by tools/constitution/notes.py and append.py.
